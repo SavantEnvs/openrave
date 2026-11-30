@@ -1,0 +1,9 @@
+project: savantenvs/openrave
+target: fuzz_load_collada
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_load_collada/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_load_collada
+    libfuzzer: true
+    timeout: 10

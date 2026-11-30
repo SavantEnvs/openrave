@@ -1,0 +1,5 @@
+Name: msgpack
+Description: msgpack-cxx header-only (shim for pkg-config lookup)
+Version: 7.0.0
+Cflags:
+Libs:

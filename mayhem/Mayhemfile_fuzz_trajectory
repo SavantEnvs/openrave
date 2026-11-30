@@ -1,0 +1,9 @@
+project: savantenvs/openrave
+target: fuzz_trajectory
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_trajectory/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_trajectory
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,8 @@
+<PlannerParameters>
+<_vinitialconfig>0 0 0</_vinitialconfig>
+<_vgoalconfig>1 1 1</_vgoalconfig>
+<_nmaxiterations>100</_nmaxiterations>
+<_fstepLength>0.04</_fstepLength>
+<_vConfigLowerLimit>-1 -1 -1</_vConfigLowerLimit>
+<_vConfigUpperLimit>1 1 1</_vConfigUpperLimit>
+</PlannerParameters>
